@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{04C785F0-2FE9-4F42-978F-6C0E079E68D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackerNewsBestStories", "src\HackerNewsBestStories\HackerNewsBestStories.csproj", "{57C11A9C-4963-4DCE-8A82-BF9E993B47A9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{6366F34B-A4B1-4B5A-81F4-10E0AB4FDE52}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackerNewsBestStories.Tests", "tests\HackerNewsBestStories.Tests\HackerNewsBestStories.Tests.csproj", "{97491C98-8862-4479-B745-942C9A119A5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{57C11A9C-4963-4DCE-8A82-BF9E993B47A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57C11A9C-4963-4DCE-8A82-BF9E993B47A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57C11A9C-4963-4DCE-8A82-BF9E993B47A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57C11A9C-4963-4DCE-8A82-BF9E993B47A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97491C98-8862-4479-B745-942C9A119A5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97491C98-8862-4479-B745-942C9A119A5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97491C98-8862-4479-B745-942C9A119A5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97491C98-8862-4479-B745-942C9A119A5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{57C11A9C-4963-4DCE-8A82-BF9E993B47A9} = {04C785F0-2FE9-4F42-978F-6C0E079E68D1}
+		{97491C98-8862-4479-B745-942C9A119A5A} = {6366F34B-A4B1-4B5A-81F4-10E0AB4FDE52}
+	EndGlobalSection
+EndGlobal

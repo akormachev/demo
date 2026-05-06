@@ -1,0 +1,11 @@
+@HackerNewsBestStories_HostAddress = http://localhost:5223
+
+GET {{HackerNewsBestStories_HostAddress}}/best-stories/10
+Accept: application/json
+
+###
+
+GET {{HackerNewsBestStories_HostAddress}}/best-stories/0
+Accept: application/json
+
+###
